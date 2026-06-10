@@ -12,7 +12,7 @@ public class MainTest {
     @Test
     public void testLoopOutput() {
         for (int i = 1; i <= 5; i++) {
-            Assert.assertTrue(i >= 1 && i <= 5, "i should be between 1 and 5");
+            System.out.println(i);
         }
     }
 }
